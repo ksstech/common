@@ -542,13 +542,13 @@ ssize_t xTermShowCurRowYColX(i16_t RowY, i16_t ColX) {
 
 int xStdioGetCurColX(terminfo_t * psTI) { return psTI ? psTI->CurX : sTI.CurX; }
 
-int xStdioGet_savColX(terminfo_t * psTI) { return psTI ? psTI->SavX : sTI.SavX; }
+int xStdioGetSavColX(terminfo_t * psTI) { return psTI ? psTI->SavX : sTI.SavX; }
 
 int xStdioGetMaxColX(terminfo_t * psTI) { return psTI ? psTI->MaxX : sTI.MaxX; };
 
 int xStdioGetCurRowY(terminfo_t * psTI) { return psTI ? psTI->CurY : sTI.CurY; }
 
-int xStdioGet_savRowY(terminfo_t * psTI) { return psTI ? psTI->SavY : sTI.SavY; }
+int xStdioGetSavRowY(terminfo_t * psTI) { return psTI ? psTI->SavY : sTI.SavY; }
 
 int xStdioGetMaxRowY(terminfo_t * psTI) { return psTI ? psTI->MaxY : sTI.MaxY; }
 

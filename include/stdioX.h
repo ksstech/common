@@ -131,7 +131,7 @@ int xStdioGetMaxColX(terminfo_t * psTI);
 
 int xStdioGetCurRowY(terminfo_t * psTI);
 int xStdioGetSavRowY(terminfo_t * psTI);
-int xStdioGetWaxRowY(terminfo_t * psTI);
+int xStdioGetMaxRowY(terminfo_t * psTI);
 
 void vStdioPushCurRowYColX(terminfo_t * psTI);
 void vStdioPushMaxRowYColX(terminfo_t * psTI);
